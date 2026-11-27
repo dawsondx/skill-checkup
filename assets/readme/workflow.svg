@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="300" viewBox="0 0 1200 300"
+     role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">skill-checkup 零命令行闭环工作流</title>
+  <desc id="wf-desc">Four-step closed loop: 1. Cross-tool local scan; 2. Interactive offline HTML clinic; 3. Copy natural-language prompt; 4. Agent backs up, cleans up, fixes configs, and verifies.</desc>
+
+  <rect x="0" y="0" width="1200" height="300" rx="22" fill="#0D1B36"/>
+  <rect x="1" y="1" width="1198" height="298" rx="21" fill="none" stroke="#223B6B" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="48" y="54" fill="#F8FAFC"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+        font-size="28" font-weight="800">四步闭环：从扫描体检到 AI 自动落地（全程免敲命令行）</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(48, 86)">
+    <rect x="0" y="0" width="248" height="172" rx="16" fill="#13274D" stroke="#2C4C8A" stroke-width="1.5"/>
+    <rect x="18" y="18" width="40" height="32" rx="8" fill="#2563EB"/>
+    <text x="38" y="41" text-anchor="middle" fill="#FFFFFF"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="20" font-weight="800">01</text>
+    <text x="70" y="42" fill="#F8FAFC"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">全量扫描</text>
+    <text x="18" y="86" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">盘点全局与工作区技能</text>
+    <text x="18" y="116" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">挖掘历史真实调用次数</text>
+    <text x="18" y="146" fill="#93C5FD"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">揪出隐藏关闭与错位路径</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 304 172 H 328 M 320 163 L 330 172 L 320 181" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(336, 86)">
+    <rect x="0" y="0" width="248" height="172" rx="16" fill="#13274D" stroke="#2C4C8A" stroke-width="1.5"/>
+    <rect x="18" y="18" width="40" height="32" rx="8" fill="#4F46E5"/>
+    <text x="38" y="41" text-anchor="middle" fill="#FFFFFF"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="20" font-weight="800">02</text>
+    <text x="70" y="42" fill="#F8FAFC"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">交互决策</text>
+    <text x="18" y="86" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">按 9 大功能赛道横向对比</text>
+    <text x="18" y="116" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">点选常驻/暂存/项目/清理</text>
+    <text x="18" y="146" fill="#A5B4FC"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">逐个勾选恢复被关闭技能</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 592 172 H 616 M 608 163 L 618 172 L 608 181" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(624, 86)">
+    <rect x="0" y="0" width="248" height="172" rx="16" fill="#13274D" stroke="#2C4C8A" stroke-width="1.5"/>
+    <rect x="18" y="18" width="40" height="32" rx="8" fill="#D97706"/>
+    <text x="38" y="41" text-anchor="middle" fill="#FFFFFF"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="20" font-weight="800">03</text>
+    <text x="70" y="42" fill="#F8FAFC"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">复制指令</text>
+    <text x="18" y="86" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">自动记录每一步操作账本</text>
+    <text x="18" y="116" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">编译结构化自然语言指令</text>
+    <text x="18" y="146" fill="#FCD34D"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">粘贴回 AI 对话框即可</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 880 172 H 904 M 896 163 L 906 172 L 896 181" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(912, 86)">
+    <rect x="0" y="0" width="240" height="172" rx="16" fill="#11333B" stroke="#2DD4A4" stroke-width="1.5"/>
+    <rect x="18" y="18" width="40" height="32" rx="8" fill="#0B7A5C"/>
+    <text x="38" y="41" text-anchor="middle" fill="#FFFFFF"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="20" font-weight="800">04</text>
+    <text x="70" y="42" fill="#F8FAFC"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="22" font-weight="700">安全落地</text>
+    <text x="18" y="86" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">先全量快照与配置备份</text>
+    <text x="18" y="116" fill="#CBD5E1"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">清理卸载 + 修复路径</text>
+    <text x="18" y="146" fill="#2DD4A4"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif"
+          font-size="18">输出前后对比验收表</text>
+  </g>
+</svg>
